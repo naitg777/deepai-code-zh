@@ -1,0 +1,43 @@
+{
+  "name": "deepai-code-zh",
+  "version": "1.0.0",
+  "description": "External Chinese localization layer for Electron desktop apps (preset: DeepAI Code). No installer modification required.",
+  "main": "runtime/injector.js",
+  "bin": {
+    "electron-zh": "runtime/injector.js"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node runtime/injector.js --launch",
+    "stop": "node runtime/stop.js",
+    "test": "node tests/unit.js",
+    "extract": "node tools/extract-strings.js"
+  },
+  "keywords": [
+    "electron",
+    "i18n",
+    "localization",
+    "chinese",
+    "translation",
+    "cdp",
+    "devtools-protocol",
+    "ui-translation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "runtime",
+    "scripts",
+    "tools",
+    "dict",
+    "config.example.json",
+    "start-zh.bat",
+    "stop-zh.bat",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "NOTICE.md"
+  ]
+}

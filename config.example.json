@@ -1,0 +1,5 @@
+{
+  "appExe": "",
+  "debugPort": 9222,
+  "note": "appExe: absolute path to the Electron app executable. Run `npm run setup` to generate config.json automatically."
+}
