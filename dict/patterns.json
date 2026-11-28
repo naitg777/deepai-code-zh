@@ -1,49 +1,201 @@
 [
-  { "re": "^Remove (.+)$", "to": "移除 {0}" },
-  { "re": "^Retry upload for (.+)$", "to": "重新上传 {0}" },
-  { "re": "^Preview (.+)$", "to": "预览 {0}" },
-  { "re": "^Close (.+)$", "to": "关闭 {0}", "cjk": true },
-  { "re": "^Save (.+)$", "to": "保存 {0}" },
-  { "re": "^Play (.+)$", "to": "播放 {0}" },
-  { "re": "^View source for (.+)$", "to": "查看 {0} 的源码" },
-  { "re": "^Duplicate (.+)$", "to": "复制 {0}" },
-  { "re": "^Edit (.+)$", "to": "编辑 {0}" },
-  { "re": "^Export (.+)$", "to": "导出 {0}" },
-  { "re": "^Downloaded (.+)$", "to": "已下载 {0}" },
-  { "re": "^Cloning (.+)$", "to": "正在克隆 {0}" },
-  { "re": "^Cloned (.+)$", "to": "已克隆 {0}" },
-  { "re": "^Commit ([0-9a-f]{4,40})$", "to": "提交 {0}" },
-  { "re": "^Pull request #(\\d+) not found$", "to": "未找到 Pull Request #{0}" },
-  { "re": "^Open pull request #(\\d+) on host$", "to": "在主机上打开 Pull Request #{0}" },
-  { "re": "^Watching pull request #(\\d+)$", "to": "正在关注 Pull Request #{0}" },
-  { "re": "^Diff scope: (.+)$", "to": "差异范围：{0}" },
-  { "re": "^Change comparison target\\. Currently (.+)$", "to": "更改对比目标。当前为 {0}" },
-  { "re": "^Task list\\. (\\d+) of (\\d+) complete\\.$", "to": "任务列表。已完成 {0}/{1}。" },
-  { "re": "^Show (\\d+) more image attachments$", "to": "再显示 {0} 个图片附件" },
-  { "re": "^Large paste attached as (.+)$", "to": "大型粘贴内容已作为 {0} 附加" },
-  { "re": "^Couldn't bring (.+) into this message$", "to": "无法将 {0} 加入此消息" },
-  { "re": "^Could not clear (.+)'s data$", "to": "无法清除 {0} 的数据" },
-  { "re": "^Open archived cloud chat (.+)$", "to": "打开已归档的云端对话 {0}" },
-  { "re": "^Unarchive cloud chat (.+)$", "to": "取消归档云端对话 {0}" },
-  { "re": "^Claude subscription · (.+)$", "to": "Claude 订阅 · {0}" },
-  { "re": "^Managed DeepAI · (.+)$", "to": "托管 DeepAI · {0}" },
-  { "re": "^ChatGPT subscription · (.+)$", "to": "ChatGPT 订阅 · {0}" },
-  { "re": "^Reconnect (.+) to view its scheduled tasks\\.$", "to": "重新连接 {0} 以查看其定时任务。" },
-  { "re": "^Failed to prepare (.+) thread\\.$", "to": "准备 {0} 会话失败。" },
-  { "re": "^This connection requires (.+)\\.$", "to": "此连接需要 {0}。" },
-  { "re": "^Connection profile (.+) is unavailable\\.$", "to": "连接配置 {0} 不可用。" },
-  { "re": "^Connection credential (.+) is unavailable\\.$", "to": "连接凭据 {0} 不可用。" },
-  { "re": "^merged branch (.+) into (.+)$", "to": "已将分支 {0} 合并到 {1}" },
-  { "re": "^cherry-picked (.+) into (.+)$", "to": "已将 {0} cherry-pick 到 {1}" },
-  { "re": "^Use (.+) for (.+) mode$", "to": "使用 {0} 作为 {1} 模式" },
-  { "re": "^Couldn't get the path of \"(.+)\"$", "to": "无法获取「{0}」的路径" },
-  { "re": "^Length should be a multiple of 4, but is (\\d+)$", "to": "长度应为 4 的倍数，当前为 {0}" },
-  { "re": "^Account menu for (.+)$", "to": "{0} 的账号菜单" },
-  { "re": "^Create new thread in (.+)$", "to": "在 {0} 中新建会话" },
-  { "re": "^Pin (.+)$", "to": "置顶 {0}", "cjk": true },
-  { "re": "^Archive (.+)$", "to": "归档 {0}", "cjk": true },
-  { "re": "^(\\d+) files? changed$", "to": "{0} 个文件已更改" },
-  { "re": "^(\\d+) lines? added$", "to": "新增 {0} 行" },
-  { "re": "^(\\d+) lines? removed$", "to": "删除 {0} 行" },
-  { "re": "^(\\d+) of (\\d+)$", "to": "{0} / {1}" }
+  {
+    "re": "^Remove (.+)$",
+    "to": "移除 {0}"
+  },
+  {
+    "re": "^Retry upload for (.+)$",
+    "to": "重新上传 {0}"
+  },
+  {
+    "re": "^Preview (.+)$",
+    "to": "预览 {0}"
+  },
+  {
+    "re": "^Close (.+)$",
+    "to": "关闭 {0}",
+    "cjk": true
+  },
+  {
+    "re": "^Save (.+)$",
+    "to": "保存 {0}"
+  },
+  {
+    "re": "^Play (.+)$",
+    "to": "播放 {0}"
+  },
+  {
+    "re": "^View source for (.+)$",
+    "to": "查看 {0} 的源码"
+  },
+  {
+    "re": "^Duplicate (.+)$",
+    "to": "复制 {0}"
+  },
+  {
+    "re": "^Edit (.+)$",
+    "to": "编辑 {0}"
+  },
+  {
+    "re": "^Export (.+)$",
+    "to": "导出 {0}"
+  },
+  {
+    "re": "^Downloaded (.+)$",
+    "to": "已下载 {0}"
+  },
+  {
+    "re": "^Cloning (.+)$",
+    "to": "正在克隆 {0}"
+  },
+  {
+    "re": "^Cloned (.+)$",
+    "to": "已克隆 {0}"
+  },
+  {
+    "re": "^Commit ([0-9a-f]{4,40})$",
+    "to": "提交 {0}"
+  },
+  {
+    "re": "^Pull request #(\\d+) not found$",
+    "to": "未找到 Pull Request #{0}"
+  },
+  {
+    "re": "^Open pull request #(\\d+) on host$",
+    "to": "在主机上打开 Pull Request #{0}"
+  },
+  {
+    "re": "^Watching pull request #(\\d+)$",
+    "to": "正在关注 Pull Request #{0}"
+  },
+  {
+    "re": "^Diff scope: (.+)$",
+    "to": "差异范围：{0}"
+  },
+  {
+    "re": "^Change comparison target\\. Currently (.+)$",
+    "to": "更改对比目标。当前为 {0}"
+  },
+  {
+    "re": "^Task list\\. (\\d+) of (\\d+) complete\\.$",
+    "to": "任务列表。已完成 {0}/{1}。"
+  },
+  {
+    "re": "^Show (\\d+) more image attachments$",
+    "to": "再显示 {0} 个图片附件"
+  },
+  {
+    "re": "^Large paste attached as (.+)$",
+    "to": "大型粘贴内容已作为 {0} 附加"
+  },
+  {
+    "re": "^Couldn't bring (.+) into this message$",
+    "to": "无法将 {0} 加入此消息"
+  },
+  {
+    "re": "^Could not clear (.+)'s data$",
+    "to": "无法清除 {0} 的数据"
+  },
+  {
+    "re": "^Open archived cloud chat (.+)$",
+    "to": "打开已归档的云端对话 {0}"
+  },
+  {
+    "re": "^Unarchive cloud chat (.+)$",
+    "to": "取消归档云端对话 {0}"
+  },
+  {
+    "re": "^Claude subscription · (.+)$",
+    "to": "Claude 订阅 · {0}"
+  },
+  {
+    "re": "^Managed DeepAI · (.+)$",
+    "to": "托管 DeepAI · {0}"
+  },
+  {
+    "re": "^ChatGPT subscription · (.+)$",
+    "to": "ChatGPT 订阅 · {0}"
+  },
+  {
+    "re": "^Reconnect (.+) to view its scheduled tasks\\.$",
+    "to": "重新连接 {0} 以查看其定时任务。"
+  },
+  {
+    "re": "^Failed to prepare (.+) thread\\.$",
+    "to": "准备 {0} 会话失败。"
+  },
+  {
+    "re": "^This connection requires (.+)\\.$",
+    "to": "此连接需要 {0}。"
+  },
+  {
+    "re": "^Connection profile (.+) is unavailable\\.$",
+    "to": "连接配置 {0} 不可用。"
+  },
+  {
+    "re": "^Connection credential (.+) is unavailable\\.$",
+    "to": "连接凭据 {0} 不可用。"
+  },
+  {
+    "re": "^merged branch (.+) into (.+)$",
+    "to": "已将分支 {0} 合并到 {1}"
+  },
+  {
+    "re": "^cherry-picked (.+) into (.+)$",
+    "to": "已将 {0} cherry-pick 到 {1}"
+  },
+  {
+    "re": "^Use (.+) for (.+) mode$",
+    "to": "使用 {0} 作为 {1} 模式"
+  },
+  {
+    "re": "^Couldn't get the path of \"(.+)\"$",
+    "to": "无法获取「{0}」的路径"
+  },
+  {
+    "re": "^Length should be a multiple of 4, but is (\\d+)$",
+    "to": "长度应为 4 的倍数，当前为 {0}"
+  },
+  {
+    "re": "^Account menu for (.+)$",
+    "to": "{0} 的账号菜单"
+  },
+  {
+    "re": "^Create new thread in (.+)$",
+    "to": "在 {0} 中新建会话"
+  },
+  {
+    "re": "^Pin (.+)$",
+    "to": "置顶 {0}",
+    "cjk": true
+  },
+  {
+    "re": "^Archive (.+)$",
+    "to": "归档 {0}",
+    "cjk": true
+  },
+  {
+    "re": "^(\\d+) files? changed$",
+    "to": "{0} 个文件已更改"
+  },
+  {
+    "re": "^(\\d+) lines? added$",
+    "to": "新增 {0} 行"
+  },
+  {
+    "re": "^(\\d+) lines? removed$",
+    "to": "删除 {0} 行"
+  },
+  {
+    "re": "^(\\d+) of (\\d+)$",
+    "to": "{0} / {1}"
+  },
+  {
+    "re": "^(.+) · (\\d+) Theos/request$",
+    "to": "{0} · {1} Theos/次"
+  },
+  {
+    "re": "^Downloading update \\((\\d+)%\\)$",
+    "to": "正在下载更新（{0}%）"
+  }
 ]
